@@ -1,0 +1,59 @@
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8ff47" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#e8ff47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="260" fill="url(#bgGrad3)"/>
+
+  <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+    <line x1="0" y1="60" x2="600" y2="60"/>
+    <line x1="0" y1="120" x2="600" y2="120"/>
+    <line x1="0" y1="180" x2="600" y2="180"/>
+    <line x1="150" y1="0" x2="150" y2="260"/>
+    <line x1="300" y1="0" x2="300" y2="260"/>
+    <line x1="450" y1="0" x2="450" y2="260"/>
+  </g>
+
+  <circle cx="420" cy="110" r="150" fill="url(#glow3)"/>
+
+  <!-- graph edges -->
+  <g stroke="#47ffcc" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M340 60 L400 40"/>
+    <path d="M400 40 L460 60"/>
+    <path d="M460 60 L460 110"/>
+    <path d="M460 110 L520 90"/>
+    <path d="M460 110 L400 140"/>
+    <path d="M400 140 L340 110"/>
+    <path d="M340 110 L340 60"/>
+    <path d="M400 140 L400 190"/>
+  </g>
+  <!-- retry loop -->
+  <path d="M460 110 C 500 150, 440 170, 400 140" stroke="#e8ff47" stroke-width="2" fill="none" stroke-dasharray="4 4" opacity="0.8"/>
+
+  <!-- nodes -->
+  <g>
+    <circle cx="340" cy="60" r="10" fill="#0a0a0a" stroke="#e8ff47" stroke-width="2.5"/>
+    <circle cx="400" cy="40" r="10" fill="#0a0a0a" stroke="#47ffcc" stroke-width="2.5"/>
+    <circle cx="460" cy="60" r="10" fill="#0a0a0a" stroke="#e8ff47" stroke-width="2.5"/>
+    <circle cx="460" cy="110" r="12" fill="#e8ff47"/>
+    <circle cx="520" cy="90" r="10" fill="#0a0a0a" stroke="#47ffcc" stroke-width="2.5"/>
+    <circle cx="400" cy="140" r="12" fill="#47ffcc"/>
+    <circle cx="340" cy="110" r="10" fill="#0a0a0a" stroke="#e8ff47" stroke-width="2.5"/>
+    <circle cx="400" cy="190" r="10" fill="#0a0a0a" stroke="#e8ff47" stroke-width="2.5"/>
+  </g>
+
+  <!-- cloud icon -->
+  <g transform="translate(60,55)" fill="none" stroke="#f0f0f0" stroke-width="2.5" opacity="0.85">
+    <path d="M8 34 a12 12 0 0 1 0 -24 a16 16 0 0 1 31 -4 a11 11 0 0 1 2 22 z"/>
+  </g>
+
+  <text x="38" y="150" font-family="Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="0.5" fill="#f0f0f0">RAG AGENT</text>
+  <text x="40" y="174" font-family="Arial, sans-serif" font-weight="400" font-size="13" letter-spacing="2" fill="#e8ff47">LANGGRAPH · AMAZON BEDROCK · AWS CDK</text>
+</svg>

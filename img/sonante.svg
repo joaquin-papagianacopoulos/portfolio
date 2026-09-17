@@ -1,0 +1,67 @@
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8ff47" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e8ff47" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="speakerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8ff47"/>
+      <stop offset="100%" stop-color="#47ffcc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="260" fill="url(#bgGrad)"/>
+
+  <!-- grid -->
+  <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+    <line x1="0" y1="60" x2="600" y2="60"/>
+    <line x1="0" y1="120" x2="600" y2="120"/>
+    <line x1="0" y1="180" x2="600" y2="180"/>
+    <line x1="150" y1="0" x2="150" y2="260"/>
+    <line x1="300" y1="0" x2="300" y2="260"/>
+    <line x1="450" y1="0" x2="450" y2="260"/>
+  </g>
+
+  <circle cx="405" cy="120" r="150" fill="url(#glow)"/>
+
+  <!-- sound waves -->
+  <g fill="none" stroke="#47ffcc" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <path d="M 400 120 a 40 40 0 0 1 0 -1"/>
+    <circle cx="380" cy="120" r="34" opacity="0.85"/>
+    <circle cx="380" cy="120" r="56" opacity="0.55"/>
+    <circle cx="380" cy="120" r="78" opacity="0.3"/>
+  </g>
+
+  <!-- speaker icon -->
+  <g transform="translate(345,95)">
+    <rect x="0" y="14" width="16" height="22" rx="3" fill="url(#speakerGrad)"/>
+    <path d="M16 12 L34 -2 L34 52 L16 38 Z" fill="url(#speakerGrad)"/>
+  </g>
+
+  <!-- Mercado Pago badge -->
+  <g transform="translate(452,55)">
+    <rect x="-30" y="-16" width="60" height="32" rx="8" fill="#00b1ea"/>
+    <path d="M -14 8 C -14 -2 -6 -8 0 -8 C 6 -8 14 -2 14 8" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="-6" r="3.4" fill="#ffffff"/>
+  </g>
+  <text x="452" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="0.3" fill="#9fdcf5">MERCADO PAGO</text>
+
+  <!-- waveform bottom -->
+  <g transform="translate(40,205)" stroke="#e8ff47" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <line x1="0" y1="0" x2="0" y2="-10"/>
+    <line x1="10" y1="0" x2="10" y2="-22"/>
+    <line x1="20" y1="0" x2="20" y2="-8"/>
+    <line x1="30" y1="0" x2="30" y2="-30"/>
+    <line x1="40" y1="0" x2="40" y2="-14"/>
+    <line x1="50" y1="0" x2="50" y2="-26"/>
+    <line x1="60" y1="0" x2="60" y2="-6"/>
+    <line x1="70" y1="0" x2="70" y2="-18"/>
+  </g>
+
+  <text x="40" y="150" font-family="Arial, sans-serif" font-weight="800" font-size="42" letter-spacing="1" fill="#f0f0f0">SONANTE</text>
+  <text x="42" y="176" font-family="Arial, sans-serif" font-weight="400" font-size="14" letter-spacing="2" fill="#47ffcc">ANUNCIA CADA COBRO EN VOZ ALTA</text>
+</svg>
